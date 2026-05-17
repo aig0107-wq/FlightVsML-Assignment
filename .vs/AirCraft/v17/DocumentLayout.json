@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4E2594DB-F2D0-EA52-DA89-622B85DF8E71}|Assembly-CSharp.csproj|C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\assets\\aircraft\\scripts\\rotate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E2594DB-F2D0-EA52-DA89-622B85DF8E71}|Assembly-CSharp.csproj|solutionrelative:assets\\aircraft\\scripts\\rotate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E2594DB-F2D0-EA52-DA89-622B85DF8E71}|Assembly-CSharp.csproj|C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\assets\\aircraft\\scripts\\racemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E2594DB-F2D0-EA52-DA89-622B85DF8E71}|Assembly-CSharp.csproj|solutionrelative:assets\\aircraft\\scripts\\racemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E2594DB-F2D0-EA52-DA89-622B85DF8E71}|Assembly-CSharp.csproj|c:\\users\\aidan\\desktop\\ml agents assignment\\flyrace_mla\\aircraft\\assets\\aircraft\\scripts\\pausemenucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E2594DB-F2D0-EA52-DA89-622B85DF8E71}|Assembly-CSharp.csproj|solutionrelative:assets\\aircraft\\scripts\\pausemenucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E2594DB-F2D0-EA52-DA89-622B85DF8E71}|Assembly-CSharp.csproj|C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\assets\\aircraft\\scripts\\mainmenucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E2594DB-F2D0-EA52-DA89-622B85DF8E71}|Assembly-CSharp.csproj|solutionrelative:assets\\aircraft\\scripts\\mainmenucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E2594DB-F2D0-EA52-DA89-622B85DF8E71}|Assembly-CSharp.csproj|C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\assets\\aircraft\\scripts\\hudcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E2594DB-F2D0-EA52-DA89-622B85DF8E71}|Assembly-CSharp.csproj|solutionrelative:assets\\aircraft\\scripts\\hudcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E2594DB-F2D0-EA52-DA89-622B85DF8E71}|Assembly-CSharp.csproj|C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\assets\\aircraft\\scripts\\gameoveruicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E2594DB-F2D0-EA52-DA89-622B85DF8E71}|Assembly-CSharp.csproj|solutionrelative:assets\\aircraft\\scripts\\gameoveruicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E2594DB-F2D0-EA52-DA89-622B85DF8E71}|Assembly-CSharp.csproj|C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\assets\\aircraft\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E2594DB-F2D0-EA52-DA89-622B85DF8E71}|Assembly-CSharp.csproj|solutionrelative:assets\\aircraft\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E2594DB-F2D0-EA52-DA89-622B85DF8E71}|Assembly-CSharp.csproj|C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\assets\\aircraft\\scripts\\countdownuicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E2594DB-F2D0-EA52-DA89-622B85DF8E71}|Assembly-CSharp.csproj|solutionrelative:assets\\aircraft\\scripts\\countdownuicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E2594DB-F2D0-EA52-DA89-622B85DF8E71}|Assembly-CSharp.csproj|C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\assets\\aircraft\\scripts\\aircraftplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E2594DB-F2D0-EA52-DA89-622B85DF8E71}|Assembly-CSharp.csproj|solutionrelative:assets\\aircraft\\scripts\\aircraftplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E2594DB-F2D0-EA52-DA89-622B85DF8E71}|Assembly-CSharp.csproj|C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\assets\\aircraft\\scripts\\aircraftarea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E2594DB-F2D0-EA52-DA89-622B85DF8E71}|Assembly-CSharp.csproj|solutionrelative:assets\\aircraft\\scripts\\aircraftarea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E2594DB-F2D0-EA52-DA89-622B85DF8E71}|Assembly-CSharp.csproj|c:\\users\\aidan\\desktop\\ml agents assignment\\flyrace_mla\\aircraft\\assets\\aircraft\\scripts\\aircraftagent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E2594DB-F2D0-EA52-DA89-622B85DF8E71}|Assembly-CSharp.csproj|solutionrelative:assets\\aircraft\\scripts\\aircraftagent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PauseMenuController.cs",
+              "DocumentMoniker": "C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\Assets\\Aircraft\\Scripts\\PauseMenuController.cs",
+              "RelativeDocumentMoniker": "Assets\\Aircraft\\Scripts\\PauseMenuController.cs",
+              "ToolTip": "C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\Assets\\Aircraft\\Scripts\\PauseMenuController.cs",
+              "RelativeToolTip": "Assets\\Aircraft\\Scripts\\PauseMenuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:58:50.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HUDController.cs",
+              "DocumentMoniker": "C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\Assets\\Aircraft\\Scripts\\HUDController.cs",
+              "RelativeDocumentMoniker": "Assets\\Aircraft\\Scripts\\HUDController.cs",
+              "ToolTip": "C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\Assets\\Aircraft\\Scripts\\HUDController.cs",
+              "RelativeToolTip": "Assets\\Aircraft\\Scripts\\HUDController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAcwF0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T00:58:04.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GameoverUIController.cs",
+              "DocumentMoniker": "C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\Assets\\Aircraft\\Scripts\\GameoverUIController.cs",
+              "RelativeDocumentMoniker": "Assets\\Aircraft\\Scripts\\GameoverUIController.cs",
+              "ToolTip": "C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\Assets\\Aircraft\\Scripts\\GameoverUIController.cs",
+              "RelativeToolTip": "Assets\\Aircraft\\Scripts\\GameoverUIController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T00:57:55.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CountdownUIController.cs",
+              "DocumentMoniker": "C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\Assets\\Aircraft\\Scripts\\CountdownUIController.cs",
+              "RelativeDocumentMoniker": "Assets\\Aircraft\\Scripts\\CountdownUIController.cs",
+              "ToolTip": "C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\Assets\\Aircraft\\Scripts\\CountdownUIController.cs",
+              "RelativeToolTip": "Assets\\Aircraft\\Scripts\\CountdownUIController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T00:57:10.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RaceManager.cs",
+              "DocumentMoniker": "C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\Assets\\Aircraft\\Scripts\\RaceManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Aircraft\\Scripts\\RaceManager.cs",
+              "ToolTip": "C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\Assets\\Aircraft\\Scripts\\RaceManager.cs",
+              "RelativeToolTip": "Assets\\Aircraft\\Scripts\\RaceManager.cs",
+              "ViewState": "AgIAANMAAAAAAAAAAADgv50AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T00:40:41.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Rotate.cs",
+              "DocumentMoniker": "C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\Assets\\Aircraft\\Scripts\\Rotate.cs",
+              "RelativeDocumentMoniker": "Assets\\Aircraft\\Scripts\\Rotate.cs",
+              "ToolTip": "C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\Assets\\Aircraft\\Scripts\\Rotate.cs",
+              "RelativeToolTip": "Assets\\Aircraft\\Scripts\\Rotate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T23:24:42.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AircraftArea.cs",
+              "DocumentMoniker": "C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\Assets\\Aircraft\\Scripts\\AircraftArea.cs",
+              "RelativeDocumentMoniker": "Assets\\Aircraft\\Scripts\\AircraftArea.cs",
+              "ToolTip": "C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\Assets\\Aircraft\\Scripts\\AircraftArea.cs",
+              "RelativeToolTip": "Assets\\Aircraft\\Scripts\\AircraftArea.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAmwHIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T21:55:36.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainMenuController.cs",
+              "DocumentMoniker": "C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\Assets\\Aircraft\\Scripts\\MainMenuController.cs",
+              "RelativeDocumentMoniker": "Assets\\Aircraft\\Scripts\\MainMenuController.cs",
+              "ToolTip": "C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\Assets\\Aircraft\\Scripts\\MainMenuController.cs",
+              "RelativeToolTip": "Assets\\Aircraft\\Scripts\\MainMenuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwCwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T23:51:04.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\Assets\\Aircraft\\Scripts\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Aircraft\\Scripts\\GameManager.cs",
+              "ToolTip": "C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\Assets\\Aircraft\\Scripts\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Aircraft\\Scripts\\GameManager.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAmwE4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T22:33:32.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AircraftPlayer.cs",
+              "DocumentMoniker": "C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\Assets\\Aircraft\\Scripts\\AircraftPlayer.cs",
+              "RelativeDocumentMoniker": "Assets\\Aircraft\\Scripts\\AircraftPlayer.cs",
+              "ToolTip": "C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\Assets\\Aircraft\\Scripts\\AircraftPlayer.cs",
+              "RelativeToolTip": "Assets\\Aircraft\\Scripts\\AircraftPlayer.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwEAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T13:28:53.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AircraftAgent.cs",
+              "DocumentMoniker": "C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\Assets\\Aircraft\\Scripts\\AircraftAgent.cs",
+              "RelativeDocumentMoniker": "Assets\\Aircraft\\Scripts\\AircraftAgent.cs",
+              "ToolTip": "C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\Assets\\Aircraft\\Scripts\\AircraftAgent.cs",
+              "RelativeToolTip": "Assets\\Aircraft\\Scripts\\AircraftAgent.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAIwI0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:58:00.946Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

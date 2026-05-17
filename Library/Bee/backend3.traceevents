@@ -1,0 +1,685 @@
+{ "cat":"", "pid":12345, "tid":0, "ts":0, "ph":"M", "name":"process_name", "args": { "name":"bee_backend" } }
+,{ "pid":12345, "tid":0, "ts":1778959911295471, "dur":49923, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1778959911345401, "dur":127, "ph":"X", "name": "RemoveStaleOutputs",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1778959911345573, "dur":745, "ph":"X", "name": "BuildQueueInit",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1778959911347315, "dur":51, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.AppUI.InternalAPIBridge.dll" }}
+,{ "pid":12345, "tid":0, "ts":1778959911347709, "dur":79, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll" }}
+,{ "pid":12345, "tid":0, "ts":1778959911348267, "dur":52, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.InputForUIModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1778959911346336, "dur":3076, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1778959911349413, "dur":15973516, "ph":"X", "name": "WaitForBuildFinished", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1778959927322939, "dur":203, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1778959927323438, "dur":2327, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
+,{ "pid":12345, "tid":1, "ts":1778959911346101, "dur":3318, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1778959911352273, "dur":467, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"C:/Program Files/Unity/Hub/Editor/6000.0.32f1/Editor/Data/il2cpp/build/deploy" }}
+,{ "pid":12345, "tid":1, "ts":1778959911352740, "dur":3577, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"C:/Program Files/Unity/Hub/Editor/6000.0.32f1/Editor/Data/il2cpp/libil2cpp" }}
+,{ "pid":12345, "tid":1, "ts":1778959911356318, "dur":68, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"C:/Program Files/Unity/Hub/Editor/6000.0.32f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport" }}
+,{ "pid":12345, "tid":1, "ts":1778959911356386, "dur":852, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"C:/Program Files/Unity/Hub/Editor/6000.0.32f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono" }}
+,{ "pid":12345, "tid":1, "ts":1778959911357284, "dur":122, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"C:/Program Files/Unity/Hub/Editor/6000.0.32f1/Editor/Data/Tools/BuildPipeline" }}
+,{ "pid":12345, "tid":1, "ts":1778959911357406, "dur":78, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"Library/PlayerDataCache/Win642/Data" }}
+,{ "pid":12345, "tid":1, "ts":1778959911349424, "dur":8170, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1778959911357609, "dur":167, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"WriteResponseFile Library/Bee/artifacts/rsp/16332287648749750559.rsp" }}
+,{ "pid":12345, "tid":1, "ts":1778959911357777, "dur":178, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1778959911357958, "dur":745, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"UnityLinker C:/Users/Aidan/Desktop/ML Agents Assignment/FlyRace_MLA/AirCraft/Library/Bee/artifacts/unitylinker_dwek.traceevents" }}
+,{ "pid":12345, "tid":1, "ts":1778959911358704, "dur":2442, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1778959911366776, "dur":885274, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":1, "ts":1778959912252052, "dur":123847, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Google.Protobuf_Packed.dll" }}
+,{ "pid":12345, "tid":1, "ts":1778959912375902, "dur":211297, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Mono.Security.dll" }}
+,{ "pid":12345, "tid":1, "ts":1778959912587201, "dur":133028, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\mscorlib.dll" }}
+,{ "pid":12345, "tid":1, "ts":1778959912720249, "dur":157664, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Xml.dll" }}
+,{ "pid":12345, "tid":1, "ts":1778959912878004, "dur":692522, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Aidan\\Desktop\\ML Agents Assignment\\FlyRace_MLA\\AirCraft\\Library\\PackageCache\\com.unity.burst\\.Runtime\\bcl.exe" }}
+,{ "pid":12345, "tid":1, "ts":1778959911366718, "dur":2203810, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"GenerateNativePluginsForAssemblies Library/Bee/artifacts/WinPlayerBuildProgram/AsyncPluginsFromLinker" }}
+,{ "pid":12345, "tid":1, "ts":1778959913573676, "dur":13748544, "ph":"X", "name": "GenerateNativePluginsForAssemblies",  "args": { "detail":"Library/Bee/artifacts/WinPlayerBuildProgram/AsyncPluginsFromLinker" }}
+,{ "pid":12345, "tid":2, "ts":1778959911346726, "dur":3129, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1778959911349860, "dur":1898, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1778959911351758, "dur":5931, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1778959911357690, "dur":74, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":2, "ts":1778959911357765, "dur":158, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1778959911357924, "dur":57, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":2, "ts":1778959911357981, "dur":8759, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1778959911366933, "dur":823621, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":2, "ts":1778959911366743, "dur":823814, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":2, "ts":1778959912190578, "dur":1261, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":2, "ts":1778959912191841, "dur":15131080, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1778959911346250, "dur":3273, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1778959911349546, "dur":1141, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1778959911350688, "dur":1179, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1778959911351868, "dur":5747, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1778959911357618, "dur":234, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":3, "ts":1778959911357853, "dur":67, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1778959911357927, "dur":8850, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1778959911366926, "dur":1165181, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Net.Http.dll" }}
+,{ "pid":12345, "tid":3, "ts":1778959911366780, "dur":1165329, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":3, "ts":1778959912532127, "dur":775, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":3, "ts":1778959912532905, "dur":14789802, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1778959911346140, "dur":3288, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1778959911349437, "dur":1898, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1778959911351335, "dur":6426, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1778959911357770, "dur":126, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1778959911357896, "dur":81, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/sharedassets0.assets.resS" }}
+,{ "pid":12345, "tid":4, "ts":1778959911357978, "dur":8780, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1778959911366864, "dur":1061419, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Security.dll" }}
+,{ "pid":12345, "tid":4, "ts":1778959911366762, "dur":1061522, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":4, "ts":1778959912428303, "dur":821, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":4, "ts":1778959912429127, "dur":14893764, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1778959911346773, "dur":3090, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1778959911349865, "dur":1356, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1778959911351222, "dur":6506, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1778959911357729, "dur":159, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":5, "ts":1778959911357924, "dur":8866, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1778959911367075, "dur":9993, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1778959911366813, "dur":10257, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1778959911377086, "dur":6134, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1778959911383284, "dur":942766, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Rendering.LightTransport.Runtime.dll" }}
+,{ "pid":12345, "tid":5, "ts":1778959911383224, "dur":942827, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.Rendering.LightTransport.Runtime.dll" }}
+,{ "pid":12345, "tid":5, "ts":1778959912326071, "dur":780, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.Rendering.LightTransport.Runtime.dll" }}
+,{ "pid":12345, "tid":5, "ts":1778959912326854, "dur":14996052, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1778959911346184, "dur":3306, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1778959911349495, "dur":1398, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1778959911350894, "dur":612, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1778959911351507, "dur":6223, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1778959911357731, "dur":122, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/D3D12/D3D12Core.dll" }}
+,{ "pid":12345, "tid":6, "ts":1778959911357854, "dur":58, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1778959911357920, "dur":8893, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1778959911366999, "dur":10537, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1778959911366815, "dur":10722, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1778959911377547, "dur":8598, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1778959911386207, "dur":9160, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1778959911386148, "dur":9220, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1778959911395383, "dur":4506, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1778959911399927, "dur":526558, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":6, "ts":1778959911399892, "dur":526595, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":6, "ts":1778959911926507, "dur":1124, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":6, "ts":1778959911927660, "dur":11153, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.dll" }}
+,{ "pid":12345, "tid":6, "ts":1778959911927634, "dur":11180, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":6, "ts":1778959911938833, "dur":749, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":6, "ts":1778959911939604, "dur":349261, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Burst.dll" }}
+,{ "pid":12345, "tid":6, "ts":1778959911939585, "dur":349282, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.Burst.dll" }}
+,{ "pid":12345, "tid":6, "ts":1778959912288886, "dur":985, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.Burst.dll" }}
+,{ "pid":12345, "tid":6, "ts":1778959912289873, "dur":15032961, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1778959911346232, "dur":3266, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1778959911349505, "dur":899, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1778959911350404, "dur":1622, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1778959911352027, "dur":5730, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1778959911357761, "dur":80, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1778959911357849, "dur":51, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1778959911357909, "dur":8820, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1778959911366887, "dur":323398, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":7, "ts":1778959911366730, "dur":323557, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":7, "ts":1778959911690315, "dur":1205, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":7, "ts":1778959911691547, "dur":523244, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Cinemachine.dll" }}
+,{ "pid":12345, "tid":7, "ts":1778959911691523, "dur":523269, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.Cinemachine.dll" }}
+,{ "pid":12345, "tid":7, "ts":1778959912214808, "dur":779, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.Cinemachine.dll" }}
+,{ "pid":12345, "tid":7, "ts":1778959912215590, "dur":15107344, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1778959911346212, "dur":3256, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1778959911349492, "dur":1548, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1778959911351041, "dur":6730, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1778959911357816, "dur":168, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1778959911357986, "dur":8833, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1778959911367113, "dur":9057, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1778959911366821, "dur":9351, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1778959911376471, "dur":7573, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1778959911384127, "dur":1202997, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Mono.Security.dll" }}
+,{ "pid":12345, "tid":8, "ts":1778959911384048, "dur":1203078, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":8, "ts":1778959912587142, "dur":664, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":8, "ts":1778959912587808, "dur":14734815, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1778959911346854, "dur":3041, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1778959911349900, "dur":1606, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1778959911351507, "dur":6200, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1778959911357708, "dur":170, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":9, "ts":1778959911357911, "dur":8811, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1778959911366846, "dur":6129, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911366723, "dur":6254, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911377494, "dur":10532, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911388094, "dur":88445, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911388028, "dur":88513, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911476558, "dur":775, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911477357, "dur":2529, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911477336, "dur":2552, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911479904, "dur":688, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911480615, "dur":2148, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911480594, "dur":2170, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911482787, "dur":657, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911483470, "dur":15597, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911483446, "dur":15622, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911499087, "dur":772, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911499888, "dur":2458, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911499862, "dur":2486, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911502365, "dur":675, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911503077, "dur":43434, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911503043, "dur":43470, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911546527, "dur":1030, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911547582, "dur":3061, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911547559, "dur":3085, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911550659, "dur":1167, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911551852, "dur":28768, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.RenderPipelines.Universal.Config.Runtime.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911551828, "dur":28793, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.RenderPipelines.Universal.Config.Runtime.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911580638, "dur":1006, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.RenderPipelines.Universal.Config.Runtime.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911581669, "dur":304755, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.AppUI.Navigation.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911581647, "dur":304779, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.AppUI.Navigation.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911886443, "dur":746, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.AppUI.Navigation.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911887214, "dur":534291, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.AppUI.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959911887193, "dur":534314, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.AppUI.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959912421528, "dur":1073, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.AppUI.dll" }}
+,{ "pid":12345, "tid":9, "ts":1778959912422603, "dur":14900035, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1778959911346328, "dur":3282, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1778959911349618, "dur":1534, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1778959911351152, "dur":6456, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1778959911357610, "dur":64, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":10, "ts":1778959911357674, "dur":107, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1778959911357791, "dur":164, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1778959911357960, "dur":8865, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1778959911366869, "dur":10861, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1778959911366826, "dur":10906, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1778959911377747, "dur":9584, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1778959911387421, "dur":7843, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1778959911387334, "dur":7932, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1778959911395289, "dur":5044, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1778959911400378, "dur":1832, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Burst.Unsafe.dll" }}
+,{ "pid":12345, "tid":10, "ts":1778959911400335, "dur":1877, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.Burst.Unsafe.dll" }}
+,{ "pid":12345, "tid":10, "ts":1778959911402251, "dur":1249, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.Burst.Unsafe.dll" }}
+,{ "pid":12345, "tid":10, "ts":1778959911403535, "dur":893205, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1778959911403504, "dur":893237, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1778959912296755, "dur":1037, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1778959912297795, "dur":15025032, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1778959911346344, "dur":3274, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1778959911349621, "dur":1224, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1778959911350845, "dur":1341, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1778959911352186, "dur":5528, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1778959911357714, "dur":53, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":11, "ts":1778959911357767, "dur":153, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1778959911357960, "dur":8786, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1778959911366952, "dur":526074, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Numerics.dll" }}
+,{ "pid":12345, "tid":11, "ts":1778959911366830, "dur":526197, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":11, "ts":1778959911893045, "dur":1080, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":11, "ts":1778959911894161, "dur":350366, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Core.dll" }}
+,{ "pid":12345, "tid":11, "ts":1778959911894129, "dur":350399, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":11, "ts":1778959912244542, "dur":1051, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":11, "ts":1778959912245595, "dur":15077278, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1778959911346370, "dur":3274, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1778959911349647, "dur":1392, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1778959911351040, "dur":6591, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1778959911357734, "dur":79, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Plugins/x86_64/AppUINativePlugin.dll" }}
+,{ "pid":12345, "tid":12, "ts":1778959911357859, "dur":8897, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1778959911366919, "dur":885153, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":12, "ts":1778959911366757, "dur":885316, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":12, "ts":1778959912252091, "dur":648, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":12, "ts":1778959912252742, "dur":15069795, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1778959911346405, "dur":3263, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1778959911349671, "dur":2165, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1778959911351836, "dur":5847, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1778959911357684, "dur":82, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":13, "ts":1778959911357767, "dur":222, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1778959911358012, "dur":8846, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1778959911367058, "dur":7267, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1778959911366859, "dur":7468, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1778959911375148, "dur":3021, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1778959911378247, "dur":4362, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.HierarchyCoreModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1778959911378173, "dur":4438, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.HierarchyCoreModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1778959911382669, "dur":8019, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.HierarchyCoreModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1778959911390748, "dur":334027, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":13, "ts":1778959911390692, "dur":334085, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":13, "ts":1778959911724797, "dur":1233, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":13, "ts":1778959911726084, "dur":318836, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.AppUI.Redux.dll" }}
+,{ "pid":12345, "tid":13, "ts":1778959911726033, "dur":318888, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.AppUI.Redux.dll" }}
+,{ "pid":12345, "tid":13, "ts":1778959912044934, "dur":595, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.AppUI.Redux.dll" }}
+,{ "pid":12345, "tid":13, "ts":1778959912045552, "dur":202635, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":13, "ts":1778959912045531, "dur":202658, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":13, "ts":1778959912248203, "dur":637, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":13, "ts":1778959912248842, "dur":15073732, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1778959911346488, "dur":3192, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1778959911349684, "dur":2135, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1778959911351819, "dur":5779, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1778959911357659, "dur":116, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1778959911357780, "dur":731, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"AddBootConfigGUID Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
+,{ "pid":12345, "tid":14, "ts":1778959911358567, "dur":8254, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1778959911366914, "dur":10705, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1778959911366843, "dur":10778, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1778959911377644, "dur":8988, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1778959911386696, "dur":4556, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1778959911386635, "dur":4619, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1778959911391282, "dur":3022, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1778959911394372, "dur":845852, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.InferenceEngine.Tokenization.dll" }}
+,{ "pid":12345, "tid":14, "ts":1778959911394308, "dur":845918, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.InferenceEngine.Tokenization.dll" }}
+,{ "pid":12345, "tid":14, "ts":1778959912240244, "dur":2488, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.InferenceEngine.Tokenization.dll" }}
+,{ "pid":12345, "tid":14, "ts":1778959912242735, "dur":15080116, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1778959911346497, "dur":3180, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1778959911349793, "dur":528, "ph":"X", "name": "File",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\6000.0.32f1\\Editor\\Data\\il2cpp\\build\\deploy\\Bee.Toolchain.MacOS.dll" }}
+,{ "pid":12345, "tid":15, "ts":1778959911349679, "dur":2295, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1778959911351974, "dur":5704, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1778959911357678, "dur":78, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":15, "ts":1778959911357908, "dur":8886, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1778959911366947, "dur":779253, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.ML-Agents.CommunicatorObjects.dll" }}
+,{ "pid":12345, "tid":15, "ts":1778959911366795, "dur":779407, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.ML-Agents.CommunicatorObjects.dll" }}
+,{ "pid":12345, "tid":15, "ts":1778959912146238, "dur":780, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.ML-Agents.CommunicatorObjects.dll" }}
+,{ "pid":12345, "tid":15, "ts":1778959912147042, "dur":2405, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1778959912147021, "dur":2428, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1778959912149460, "dur":818, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1778959912150302, "dur":13128, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1778959912150280, "dur":13151, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1778959912163452, "dur":787, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1778959912164242, "dur":15158297, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1778959911346533, "dur":3153, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1778959911349763, "dur":517, "ph":"X", "name": "File",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\6000.0.32f1\\Editor\\Data\\Tools\\BuildPipeline\\ScriptCompilationBuildProgram.exe" }}
+,{ "pid":12345, "tid":16, "ts":1778959911349690, "dur":1345, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1778959911351035, "dur":6731, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1778959911357813, "dur":97, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1778959911357914, "dur":8883, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1778959911367042, "dur":643728, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.InferenceEngine.dll" }}
+,{ "pid":12345, "tid":16, "ts":1778959911366800, "dur":643971, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.InferenceEngine.dll" }}
+,{ "pid":12345, "tid":16, "ts":1778959912010803, "dur":1303, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.InferenceEngine.dll" }}
+,{ "pid":12345, "tid":16, "ts":1778959912012137, "dur":11906, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1778959912012110, "dur":11935, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1778959912024063, "dur":786, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1778959912024874, "dur":2677, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1778959912024852, "dur":2700, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1778959912027562, "dur":1379, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1778959912028976, "dur":5802, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1778959912028943, "dur":5837, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1778959912034798, "dur":651, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1778959912035471, "dur":8103, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1778959912035452, "dur":8124, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1778959912043587, "dur":621, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1778959912044236, "dur":9215, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1778959912044210, "dur":9243, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1778959912053471, "dur":663, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1778959912054157, "dur":154375, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.AppUI.Undo.dll" }}
+,{ "pid":12345, "tid":16, "ts":1778959912054136, "dur":154398, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.AppUI.Undo.dll" }}
+,{ "pid":12345, "tid":16, "ts":1778959912208550, "dur":614, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.AppUI.Undo.dll" }}
+,{ "pid":12345, "tid":16, "ts":1778959912209167, "dur":15113402, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1778959911346579, "dur":3121, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1778959911349703, "dur":1812, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1778959911351515, "dur":6112, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1778959911357628, "dur":80, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":17, "ts":1778959911357813, "dur":199, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1778959911358019, "dur":8725, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1778959911366877, "dur":10810, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":17, "ts":1778959911366746, "dur":10943, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":17, "ts":1778959911377698, "dur":10320, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":17, "ts":1778959911388063, "dur":5052, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.PropertiesModule.dll" }}
+,{ "pid":12345, "tid":17, "ts":1778959911388021, "dur":5096, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.PropertiesModule.dll" }}
+,{ "pid":12345, "tid":17, "ts":1778959911393132, "dur":3409, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.PropertiesModule.dll" }}
+,{ "pid":12345, "tid":17, "ts":1778959911396705, "dur":364700, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Configuration.dll" }}
+,{ "pid":12345, "tid":17, "ts":1778959911396545, "dur":364861, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":17, "ts":1778959911761424, "dur":838, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":17, "ts":1778959911762289, "dur":6349, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":17, "ts":1778959911762265, "dur":6375, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":17, "ts":1778959911768655, "dur":699, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":17, "ts":1778959911769377, "dur":6478, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":17, "ts":1778959911769357, "dur":6500, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":17, "ts":1778959911775875, "dur":761, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":17, "ts":1778959911776661, "dur":943550, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\mscorlib.dll" }}
+,{ "pid":12345, "tid":17, "ts":1778959911776639, "dur":943573, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":17, "ts":1778959912720229, "dur":1916, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":17, "ts":1778959912722148, "dur":14600767, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1778959911346591, "dur":3190, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1778959911349784, "dur":2091, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1778959911351876, "dur":5729, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1778959911357646, "dur":198, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1778959911357882, "dur":8843, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1778959911366855, "dur":26136, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.RenderPipelines.Core.ShaderLibrary.dll" }}
+,{ "pid":12345, "tid":18, "ts":1778959911366726, "dur":26268, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.RenderPipelines.Core.ShaderLibrary.dll" }}
+,{ "pid":12345, "tid":18, "ts":1778959911393025, "dur":7064, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.RenderPipelines.Core.ShaderLibrary.dll" }}
+,{ "pid":12345, "tid":18, "ts":1778959911400162, "dur":1005551, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Drawing.dll" }}
+,{ "pid":12345, "tid":18, "ts":1778959911400091, "dur":1005624, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":18, "ts":1778959912405733, "dur":1293, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":18, "ts":1778959912407028, "dur":14915709, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1778959911346615, "dur":3171, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1778959911349789, "dur":2006, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1778959911351795, "dur":5925, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1778959911357721, "dur":148, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":19, "ts":1778959911357869, "dur":54, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1778959911357948, "dur":8890, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1778959911366930, "dur":26860, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Collections.LowLevel.ILSupport.dll" }}
+,{ "pid":12345, "tid":19, "ts":1778959911366840, "dur":26952, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.Collections.LowLevel.ILSupport.dll" }}
+,{ "pid":12345, "tid":19, "ts":1778959911393825, "dur":3671, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.Collections.LowLevel.ILSupport.dll" }}
+,{ "pid":12345, "tid":19, "ts":1778959911397558, "dur":115530, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Runtime.dll" }}
+,{ "pid":12345, "tid":19, "ts":1778959911397498, "dur":115591, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Runtime.dll" }}
+,{ "pid":12345, "tid":19, "ts":1778959911513107, "dur":1303, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Runtime.dll" }}
+,{ "pid":12345, "tid":19, "ts":1778959911514448, "dur":448919, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.RenderPipelines.Universal.2D.Runtime.dll" }}
+,{ "pid":12345, "tid":19, "ts":1778959911514414, "dur":448955, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.RenderPipelines.Universal.2D.Runtime.dll" }}
+,{ "pid":12345, "tid":19, "ts":1778959911963382, "dur":828, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.RenderPipelines.Universal.2D.Runtime.dll" }}
+,{ "pid":12345, "tid":19, "ts":1778959911964234, "dur":17479, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":19, "ts":1778959911964213, "dur":17503, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":19, "ts":1778959911981729, "dur":1194, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":19, "ts":1778959911982949, "dur":2274, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":19, "ts":1778959911982925, "dur":2300, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":19, "ts":1778959911985240, "dur":873, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":19, "ts":1778959911986158, "dur":200270, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Transactions.dll" }}
+,{ "pid":12345, "tid":19, "ts":1778959911986116, "dur":200314, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":19, "ts":1778959912186448, "dur":1023, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":19, "ts":1778959912187473, "dur":15135493, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1778959911346641, "dur":3172, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1778959911349817, "dur":1525, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1778959911351342, "dur":6404, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1778959911357748, "dur":71, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Plugins/x86_64/libonigwrap.dll" }}
+,{ "pid":12345, "tid":20, "ts":1778959911357819, "dur":169, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1778959911358007, "dur":8826, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1778959911366885, "dur":10897, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":20, "ts":1778959911366834, "dur":10950, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":20, "ts":1778959911377797, "dur":10368, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":20, "ts":1778959911388216, "dur":922884, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.RenderPipelines.Core.Runtime.dll" }}
+,{ "pid":12345, "tid":20, "ts":1778959911388167, "dur":922935, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.RenderPipelines.Core.Runtime.dll" }}
+,{ "pid":12345, "tid":20, "ts":1778959912311121, "dur":966, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.RenderPipelines.Core.Runtime.dll" }}
+,{ "pid":12345, "tid":20, "ts":1778959912312090, "dur":15010656, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":21, "ts":1778959911346663, "dur":3162, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":21, "ts":1778959911349830, "dur":1572, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":21, "ts":1778959911351402, "dur":6256, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":21, "ts":1778959911357659, "dur":181, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":21, "ts":1778959911357841, "dur":56, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":21, "ts":1778959911357897, "dur":65, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":21, "ts":1778959911357962, "dur":8771, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":21, "ts":1778959911367160, "dur":396722, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Grpc.Core.dll" }}
+,{ "pid":12345, "tid":21, "ts":1778959911366737, "dur":397146, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Grpc.Core.dll" }}
+,{ "pid":12345, "tid":21, "ts":1778959911763903, "dur":857, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Grpc.Core.dll" }}
+,{ "pid":12345, "tid":21, "ts":1778959911764909, "dur":17614, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Multiplayer.Center.Common.dll" }}
+,{ "pid":12345, "tid":21, "ts":1778959911764763, "dur":17761, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.Multiplayer.Center.Common.dll" }}
+,{ "pid":12345, "tid":21, "ts":1778959911782544, "dur":808, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.Multiplayer.Center.Common.dll" }}
+,{ "pid":12345, "tid":21, "ts":1778959911783376, "dur":512246, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.IO.Abstractions.TestingHelpers.dll" }}
+,{ "pid":12345, "tid":21, "ts":1778959911783355, "dur":512269, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.IO.Abstractions.TestingHelpers.dll" }}
+,{ "pid":12345, "tid":21, "ts":1778959912295643, "dur":745, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.IO.Abstractions.TestingHelpers.dll" }}
+,{ "pid":12345, "tid":21, "ts":1778959912296390, "dur":15026388, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":22, "ts":1778959911346690, "dur":3143, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":22, "ts":1778959911349842, "dur":2191, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":22, "ts":1778959911352034, "dur":5698, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":22, "ts":1778959911357739, "dur":121, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959911357860, "dur":65, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":22, "ts":1778959911357956, "dur":8826, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":22, "ts":1778959911366891, "dur":28226, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.RenderPipeline.Universal.ShaderLibrary.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959911366785, "dur":28334, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.RenderPipeline.Universal.ShaderLibrary.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959911399443, "dur":55, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":22, "ts":1778959911395160, "dur":4353, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.RenderPipeline.Universal.ShaderLibrary.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959911399561, "dur":451044, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959911399517, "dur":451090, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959911850624, "dur":1043, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959911851693, "dur":9492, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959911851669, "dur":9518, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959911861202, "dur":739, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959911861968, "dur":7363, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.ContentLoadModule.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959911861943, "dur":7390, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.ContentLoadModule.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959911869350, "dur":768, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.ContentLoadModule.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959911870149, "dur":6592, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959911870121, "dur":6622, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959911876758, "dur":659, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959911877480, "dur":207787, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\netstandard.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959911877420, "dur":207849, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959912085310, "dur":824, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959912086159, "dur":55441, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959912086137, "dur":55465, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959912141619, "dur":1285, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959912142957, "dur":8065, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959912142907, "dur":8116, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959912151039, "dur":709, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":22, "ts":1778959912151749, "dur":15170792, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":23, "ts":1778959911346708, "dur":3135, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":23, "ts":1778959911349847, "dur":1456, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":23, "ts":1778959911351303, "dur":6317, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":23, "ts":1778959911357624, "dur":86, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":23, "ts":1778959911357753, "dur":231, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":23, "ts":1778959911358007, "dur":8744, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":23, "ts":1778959911366856, "dur":368695, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Newtonsoft.Json.dll" }}
+,{ "pid":12345, "tid":23, "ts":1778959911366755, "dur":368798, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Newtonsoft.Json.dll" }}
+,{ "pid":12345, "tid":23, "ts":1778959911735571, "dur":1387, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Newtonsoft.Json.dll" }}
+,{ "pid":12345, "tid":23, "ts":1778959911736984, "dur":562392, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":23, "ts":1778959911736962, "dur":562416, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":23, "ts":1778959912299395, "dur":1166, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":23, "ts":1778959912300564, "dur":15022206, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":24, "ts":1778959911346167, "dur":3272, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":24, "ts":1778959911349444, "dur":1281, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":24, "ts":1778959911350726, "dur":1283, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":24, "ts":1778959911352009, "dur":5709, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":24, "ts":1778959911357720, "dur":232, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":24, "ts":1778959911357952, "dur":58, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":24, "ts":1778959911358017, "dur":8784, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":24, "ts":1778959911366864, "dur":10504, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.MultiplayerModule.dll" }}
+,{ "pid":12345, "tid":24, "ts":1778959911366802, "dur":10567, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.MultiplayerModule.dll" }}
+,{ "pid":12345, "tid":24, "ts":1778959911377379, "dur":7101, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.MultiplayerModule.dll" }}
+,{ "pid":12345, "tid":24, "ts":1778959911384524, "dur":278156, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.InputSystem.ForUI.dll" }}
+,{ "pid":12345, "tid":24, "ts":1778959911384482, "dur":278200, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.InputSystem.ForUI.dll" }}
+,{ "pid":12345, "tid":24, "ts":1778959911662698, "dur":714, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.InputSystem.ForUI.dll" }}
+,{ "pid":12345, "tid":24, "ts":1778959911663439, "dur":456047, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.InputSystem.dll" }}
+,{ "pid":12345, "tid":24, "ts":1778959911663415, "dur":456073, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.InputSystem.dll" }}
+,{ "pid":12345, "tid":24, "ts":1778959912119526, "dur":1338, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.InputSystem.dll" }}
+,{ "pid":12345, "tid":24, "ts":1778959912120937, "dur":6697, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":24, "ts":1778959912120868, "dur":6768, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":24, "ts":1778959912127656, "dur":780, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":24, "ts":1778959912128459, "dur":435009, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":24, "ts":1778959912128439, "dur":435030, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":24, "ts":1778959912563486, "dur":824, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":24, "ts":1778959912564312, "dur":14758376, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":25, "ts":1778959911346175, "dur":3271, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":25, "ts":1778959911349449, "dur":1009, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":25, "ts":1778959911350458, "dur":1348, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":25, "ts":1778959911351807, "dur":5903, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":25, "ts":1778959911357713, "dur":121, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":25, "ts":1778959911357865, "dur":8863, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":25, "ts":1778959911366860, "dur":10067, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":25, "ts":1778959911366729, "dur":10220, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":25, "ts":1778959911376968, "dur":5149, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":25, "ts":1778959911382166, "dur":198940, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.AI.Navigation.dll" }}
+,{ "pid":12345, "tid":25, "ts":1778959911382122, "dur":198986, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.AI.Navigation.dll" }}
+,{ "pid":12345, "tid":25, "ts":1778959911581133, "dur":691, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.AI.Navigation.dll" }}
+,{ "pid":12345, "tid":25, "ts":1778959911581846, "dur":404054, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Collections.dll" }}
+,{ "pid":12345, "tid":25, "ts":1778959911581825, "dur":404077, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.Collections.dll" }}
+,{ "pid":12345, "tid":25, "ts":1778959911985914, "dur":883, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.Collections.dll" }}
+,{ "pid":12345, "tid":25, "ts":1778959911986820, "dur":5057, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":25, "ts":1778959911986799, "dur":5080, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":25, "ts":1778959911991896, "dur":735, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":25, "ts":1778959911992653, "dur":383235, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Google.Protobuf_Packed.dll" }}
+,{ "pid":12345, "tid":25, "ts":1778959911992633, "dur":383257, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Google.Protobuf_Packed.dll" }}
+,{ "pid":12345, "tid":25, "ts":1778959912375910, "dur":1201, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Google.Protobuf_Packed.dll" }}
+,{ "pid":12345, "tid":25, "ts":1778959912377113, "dur":14945729, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":26, "ts":1778959911346786, "dur":3088, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":26, "ts":1778959911349880, "dur":1282, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":26, "ts":1778959911351163, "dur":6466, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":26, "ts":1778959911357630, "dur":126, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":26, "ts":1778959911357757, "dur":126, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":26, "ts":1778959911357886, "dur":8834, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":26, "ts":1778959911366788, "dur":10565, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.AMDModule.dll" }}
+,{ "pid":12345, "tid":26, "ts":1778959911366722, "dur":10633, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.AMDModule.dll" }}
+,{ "pid":12345, "tid":26, "ts":1778959911377377, "dur":7857, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.AMDModule.dll" }}
+,{ "pid":12345, "tid":26, "ts":1778959911385456, "dur":6471, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":26, "ts":1778959911385237, "dur":6691, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":26, "ts":1778959911391951, "dur":2501, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":26, "ts":1778959911394516, "dur":208210, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":26, "ts":1778959911394455, "dur":208273, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":26, "ts":1778959911602751, "dur":984, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":26, "ts":1778959911603768, "dur":915571, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":26, "ts":1778959911603739, "dur":915602, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":26, "ts":1778959912519359, "dur":803, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":26, "ts":1778959912520164, "dur":14802510, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":27, "ts":1778959911346826, "dur":3057, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":27, "ts":1778959911349895, "dur":1864, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":27, "ts":1778959911351760, "dur":5965, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":27, "ts":1778959911357727, "dur":111, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft.exe" }}
+,{ "pid":12345, "tid":27, "ts":1778959911357838, "dur":57, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":27, "ts":1778959911357895, "dur":64, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft.exe" }}
+,{ "pid":12345, "tid":27, "ts":1778959911357960, "dur":8811, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":27, "ts":1778959911366882, "dur":626757, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":27, "ts":1778959911366774, "dur":626866, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":27, "ts":1778959911993661, "dur":780, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":27, "ts":1778959911994469, "dur":21362, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":27, "ts":1778959911994443, "dur":21390, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":27, "ts":1778959912015871, "dur":1513, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":27, "ts":1778959912017442, "dur":10082, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":27, "ts":1778959912017388, "dur":10138, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":27, "ts":1778959912027543, "dur":1172, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":27, "ts":1778959912028741, "dur":6529, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":27, "ts":1778959912028718, "dur":6553, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":27, "ts":1778959912035286, "dur":829, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":27, "ts":1778959912036144, "dur":6351, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":27, "ts":1778959912036118, "dur":6378, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":27, "ts":1778959912042534, "dur":980, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":27, "ts":1778959912043540, "dur":10977, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":27, "ts":1778959912043517, "dur":11001, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":27, "ts":1778959912054529, "dur":537, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":27, "ts":1778959912055088, "dur":207937, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.AppUI.MVVM.dll" }}
+,{ "pid":12345, "tid":27, "ts":1778959912055068, "dur":207959, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.AppUI.MVVM.dll" }}
+,{ "pid":12345, "tid":27, "ts":1778959912263045, "dur":647, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.AppUI.MVVM.dll" }}
+,{ "pid":12345, "tid":27, "ts":1778959912263694, "dur":15059110, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":28, "ts":1778959911346298, "dur":3278, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":28, "ts":1778959911349604, "dur":1989, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":28, "ts":1778959911351593, "dur":6083, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":28, "ts":1778959911357677, "dur":205, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":28, "ts":1778959911357883, "dur":53, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":28, "ts":1778959911357944, "dur":8773, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":28, "ts":1778959911366808, "dur":8144, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":28, "ts":1778959911366720, "dur":8234, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":28, "ts":1778959911375251, "dur":3074, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":28, "ts":1778959911378378, "dur":4226, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":28, "ts":1778959911378327, "dur":4279, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":28, "ts":1778959911382664, "dur":8412, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":28, "ts":1778959911391122, "dur":942058, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.dll" }}
+,{ "pid":12345, "tid":28, "ts":1778959911391079, "dur":942102, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":28, "ts":1778959912333202, "dur":1743, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":28, "ts":1778959912334950, "dur":14988024, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":29, "ts":1778959911346880, "dur":3036, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":29, "ts":1778959911349918, "dur":1836, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":29, "ts":1778959911351754, "dur":5857, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":29, "ts":1778959911357612, "dur":70, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":29, "ts":1778959911357738, "dur":73, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Plugins/ARM64/AppUINativePlugin.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911357811, "dur":132, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":29, "ts":1778959911357946, "dur":8884, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":29, "ts":1778959911366913, "dur":10219, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911366831, "dur":10302, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911377150, "dur":8758, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911385969, "dur":7132, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911385912, "dur":7191, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911393120, "dur":4146, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911397335, "dur":113386, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.ML-Agents.Input.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911397269, "dur":113453, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.ML-Agents.Input.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911510740, "dur":973, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.ML-Agents.Input.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911511739, "dur":34485, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911511715, "dur":34511, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911546246, "dur":1090, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911547371, "dur":2765, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911547339, "dur":2799, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911550155, "dur":1521, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911551707, "dur":2253, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.RenderPipelines.Core.Runtime.Shared.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911551679, "dur":2282, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.RenderPipelines.Core.Runtime.Shared.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911553980, "dur":723, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.RenderPipelines.Core.Runtime.Shared.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911554727, "dur":9878, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Interactive.Async.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911554705, "dur":9901, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Interactive.Async.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911564624, "dur":838, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Interactive.Async.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911565509, "dur":374989, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.RenderPipelines.GPUDriven.Runtime.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911565464, "dur":375035, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.RenderPipelines.GPUDriven.Runtime.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911940534, "dur":821, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.RenderPipelines.GPUDriven.Runtime.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911941378, "dur":2254, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.InputForUIModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911941357, "dur":2277, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.InputForUIModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911943648, "dur":626, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.InputForUIModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911944296, "dur":3626, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911944276, "dur":3647, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911947940, "dur":648, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911948610, "dur":5734, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.GraphicsStateCollectionSerializerModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911948590, "dur":5758, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911954366, "dur":619, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911955007, "dur":7161, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.ShaderVariantAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911954988, "dur":7182, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911962182, "dur":634, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911962840, "dur":6023, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911962819, "dur":6045, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911968881, "dur":730, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911969633, "dur":6493, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911969613, "dur":6514, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911976144, "dur":609, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911976774, "dur":4638, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911976756, "dur":4658, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911981430, "dur":751, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911982207, "dur":244790, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.RenderPipelines.Universal.Runtime.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959911982184, "dur":244815, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.RenderPipelines.Universal.Runtime.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959912227016, "dur":980, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.RenderPipelines.Universal.Runtime.dll" }}
+,{ "pid":12345, "tid":29, "ts":1778959912227998, "dur":15094861, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":30, "ts":1778959911346902, "dur":3024, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":30, "ts":1778959911350058, "dur":602, "ph":"X", "name": "File",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\6000.0.32f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\Facades\\System.Diagnostics.Tools.dll" }}
+,{ "pid":12345, "tid":30, "ts":1778959911349932, "dur":2052, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":30, "ts":1778959911351984, "dur":5647, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":30, "ts":1778959911357631, "dur":61, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":30, "ts":1778959911357692, "dur":52, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":30, "ts":1778959911357749, "dur":66, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Plugins/x86_64/grpc_csharp_ext.x64.dll" }}
+,{ "pid":12345, "tid":30, "ts":1778959911357861, "dur":8899, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":30, "ts":1778959911366795, "dur":763343, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.ML-Agents.dll" }}
+,{ "pid":12345, "tid":30, "ts":1778959911366760, "dur":763380, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.ML-Agents.dll" }}
+,{ "pid":12345, "tid":30, "ts":1778959912130155, "dur":879, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.ML-Agents.dll" }}
+,{ "pid":12345, "tid":30, "ts":1778959912131060, "dur":7496, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":30, "ts":1778959912131037, "dur":7521, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":30, "ts":1778959912138579, "dur":2343, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":30, "ts":1778959912140951, "dur":8417, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":30, "ts":1778959912140927, "dur":8444, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":30, "ts":1778959912149393, "dur":941, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":30, "ts":1778959912150361, "dur":13981, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":30, "ts":1778959912150336, "dur":14008, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":30, "ts":1778959912164361, "dur":767, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":30, "ts":1778959912165129, "dur":15157413, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":31, "ts":1778959911346925, "dur":3018, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":31, "ts":1778959911349949, "dur":1587, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":31, "ts":1778959911351536, "dur":6133, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":31, "ts":1778959911357670, "dur":81, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":31, "ts":1778959911357797, "dur":130, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":31, "ts":1778959911357940, "dur":8863, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":31, "ts":1778959911366912, "dur":10759, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":31, "ts":1778959911366804, "dur":10868, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":31, "ts":1778959911377686, "dur":9946, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":31, "ts":1778959911387670, "dur":22150, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":31, "ts":1778959911387634, "dur":22188, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":31, "ts":1778959911409853, "dur":1251, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":31, "ts":1778959911411150, "dur":10659, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":31, "ts":1778959911411108, "dur":10704, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":31, "ts":1778959911421839, "dur":1208, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":31, "ts":1778959911423085, "dur":268208, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.IO.Abstractions.dll" }}
+,{ "pid":12345, "tid":31, "ts":1778959911423050, "dur":268244, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.IO.Abstractions.dll" }}
+,{ "pid":12345, "tid":31, "ts":1778959911691310, "dur":677, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.IO.Abstractions.dll" }}
+,{ "pid":12345, "tid":31, "ts":1778959911692019, "dur":263390, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Mathematics.dll" }}
+,{ "pid":12345, "tid":31, "ts":1778959911691989, "dur":263422, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.Mathematics.dll" }}
+,{ "pid":12345, "tid":31, "ts":1778959911955425, "dur":845, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.Mathematics.dll" }}
+,{ "pid":12345, "tid":31, "ts":1778959911956293, "dur":4059, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":31, "ts":1778959911956272, "dur":4082, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":31, "ts":1778959911960386, "dur":898, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":31, "ts":1778959911961308, "dur":170779, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.AppUI.InternalAPIBridge.dll" }}
+,{ "pid":12345, "tid":31, "ts":1778959911961287, "dur":170801, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.AppUI.InternalAPIBridge.dll" }}
+,{ "pid":12345, "tid":31, "ts":1778959912132105, "dur":770, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.AppUI.InternalAPIBridge.dll" }}
+,{ "pid":12345, "tid":31, "ts":1778959912132899, "dur":744956, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Xml.dll" }}
+,{ "pid":12345, "tid":31, "ts":1778959912132878, "dur":744979, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":31, "ts":1778959912877872, "dur":1593, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":31, "ts":1778959912879468, "dur":14443141, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":32, "ts":1778959911346962, "dur":2994, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":32, "ts":1778959911349957, "dur":1466, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":32, "ts":1778959911351423, "dur":6237, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":32, "ts":1778959911357879, "dur":8907, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":32, "ts":1778959911366902, "dur":10264, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911366788, "dur":10380, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911377206, "dur":7123, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911384476, "dur":391775, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Splines.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911384342, "dur":391911, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.Splines.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911776282, "dur":788, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.Splines.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911777100, "dur":5659, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911777072, "dur":5688, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911782775, "dur":1037, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911783844, "dur":11415, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.MarshallingModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911783814, "dur":11447, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.MarshallingModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911795279, "dur":817, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.MarshallingModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911796129, "dur":12754, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911796099, "dur":12786, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911808903, "dur":1124, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911810059, "dur":7830, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911810031, "dur":7860, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911817919, "dur":855, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911818798, "dur":9701, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911818777, "dur":9724, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911828520, "dur":714, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911829273, "dur":5973, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911829238, "dur":6010, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911835266, "dur":918, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911836211, "dur":13914, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911836187, "dur":13940, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911850145, "dur":1394, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911851569, "dur":9333, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911851542, "dur":9363, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911860926, "dur":776, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911861733, "dur":78534, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.RenderPipelines.Universal.Shaders.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911861705, "dur":78564, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.RenderPipelines.Universal.Shaders.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911940300, "dur":875, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/Unity.RenderPipelines.Universal.Shaders.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911941204, "dur":634034, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Data.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959911941178, "dur":634062, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959912575276, "dur":1342, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Aidan/Desktop/FlightVsMl.Build/AirCraft_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":32, "ts":1778959912576620, "dur":14746196, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1778959927329590, "dur":1170, "ph":"X", "name": "ProfilerWriteOutput" }
+,
